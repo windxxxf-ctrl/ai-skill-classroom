@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <title>AI Skill 实战课</title>
+  <style>
+    [hidden] { display: none !important; }
+    body {
+      display: grid;
+      min-height: 100dvh;
+      margin: 0;
+      place-items: center;
+      background: #f3f3ff;
+      color: #252553;
+      font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+    main {
+      box-sizing: border-box;
+      width: min(90vw, 31rem);
+      padding: 2rem;
+      text-align: center;
+      background: white;
+      border: 1px solid #e3e3f4;
+      border-radius: 1rem;
+    }
+    h1 { margin: 0 0 0.75rem; font-size: clamp(1.45rem, 5vw, 2rem); }
+    p { margin: 0; color: #525475; font-size: 1rem; line-height: 1.55; }
+    iframe { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; background: white; }
+  </style>
+  <script src="open-course.js" defer></script>
+</head>
+<body>
+  <main id="opening">
+    <h1>AI Skill 实战课</h1>
+    <p id="status" role="status">正在打开课件…</p>
+  </main>
+  <iframe id="course" title="AI Skill 实战课" allow="fullscreen; clipboard-write" allowfullscreen hidden></iframe>
+</body>
+</html>
