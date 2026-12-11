@@ -16,7 +16,7 @@ async function showCourse() {
       character => character.charCodeAt(0),
     );
     const key = await crypto.subtle.importKey('raw', keyBytes, 'AES-GCM', false, ['decrypt']);
-    const response = await fetch('course.bin?v=659626ddaf23');
+    const response = await fetch('course.bin?v=da7c00375c2c');
     if (!response.ok) throw new Error('Course could not be loaded');
 
     // Layout is the initialization vector followed by ciphertext and its authentication tag.
